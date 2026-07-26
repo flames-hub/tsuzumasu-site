@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>つづマス — 今日も、一マス。</title>
+  <meta name="description" content="100日を、100色の思い出に。ゴールのある習慣トラッカー「つづマス」の公式サイトです。">
+  <link rel="canonical" href="https://flames-hub.github.io/tsuzumasu-site/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="つづマス — 今日も、一マス。">
+  <meta property="og:description" content="100日を、100色の思い出に。">
+  <meta property="og:url" content="https://flames-hub.github.io/tsuzumasu-site/">
+  <meta property="og:image" content="https://flames-hub.github.io/tsuzumasu-site/assets/og.jpg">
+</head>
+<body>
+  <header class="nav shell">
+    <a class="brand" href="./" aria-label="つづマス トップ">つづマス</a>
+    <nav class="navLinks" aria-label="メインナビゲーション">
+      <a href="support/">サポート</a>
+      <a href="privacy/">プライバシー</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div class="heroCopy">
+        <p class="eyebrow">100日を、100色の思い出に。</p>
+        <h1>今日も、<br>一マス。</h1>
+        <p class="lead">つづマスは、ゴールのある習慣トラッカー。頑張り具合を色の濃さで残し、途切れたあとに戻れた日も、ちゃんと前進として祝います。</p>
+        <p class="availability">iPhone・iOS 18.0以降に対応</p>
+      </div>
+      <div class="mosaicCard" aria-label="100マスの進捗イメージ">
+        <div class="mosaicHeader"><span>英語を10分</span><strong>Day 27 / 100</strong></div>
+        <div class="mosaic" id="mosaic" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="features shell" aria-labelledby="feature-title">
+      <div class="sectionHeading">
+        <p class="eyebrow">続け方は、ひとつじゃない</p>
+        <h2 id="feature-title">小さな達成に、物語が残る。</h2>
+      </div>
+      <div class="featureGrid">
+        <article><span class="featureIcon">◫</span><h3>100色モザイク</h3><p>「ちょこっと」「いつも通り」「やりきった」。毎日の手応えが、マスの色の濃さになります。</p></article>
+        <article><span class="featureIcon">✉</span><h3>未来レター</h3><p>続けた未来の自分へ言葉を預け、決めた節目に開封。目標の途中に小さな楽しみを置けます。</p></article>
+        <article><span class="featureIcon">↺</span><h3>おかえりバッジ</h3><p>空いた日があっても大丈夫。戻ってきた一日を記録し、再開できたことそのものを祝います。</p></article>
+      </div>
+    </section>
+
+    <section class="promise shell">
+      <div><p class="eyebrow">あなたの記録は、あなたのもの</p><h2>アカウント登録なし。<br>記録は端末の中に。</h2></div>
+      <p>チャレンジや毎日の記録を外部サーバーへ送信しません。通知もiPhoneのローカル通知を使います。</p>
+    </section>
+  </main>
+
+  <footer class="footer shell"><span>© 2026 TAMA</span><div><a href="support/">サポート</a><a href="privacy/">プライバシーポリシー</a></div></footer>
+  <script>
+    const mosaic = document.getElementById("mosaic");
+    for (let i = 0; i < 100; i += 1) {
+      const cell = document.createElement("span");
+      if (i < 27) cell.className = `filled level${(i % 3) + 1}`;
+      mosaic.appendChild(cell);
+    }
+  </script>
+</body>
+</html>
